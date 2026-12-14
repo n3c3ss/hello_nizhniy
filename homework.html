@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Привет, Нижний!</title>
+    <link rel="stylesheet" href="homework.css">
+</head>
+<body>
+
+    <div class="background"></div>
+    <div class="overlay"></div>
+    <div class="stars" id="stars"></div>
+
+    <header>
+        <div class="logo">НН<span>.</span></div>
+    </header>
+
+    <main>
+        <div class="circle-container">
+
+            <div class="outer-circle"></div>
+
+            <div class="rotating-text">
+                <svg viewBox="0 0 500 500">
+                    <defs>
+                        <path id="textCircle"
+                        d="M 250,250 m -205,0
+                        a 205,205 0 1,1 410,0
+                        a 205,205 0 1,1 -410,0"/>
+                    </defs>
+
+                    <text>
+                        <textPath href="#textCircle">
+                            НИЖНИЙ НОВГОРОД · ГОРОД НАД ВОЛГОЙ · 
+                        </textPath>
+                    </text>
+                </svg>
+            </div>
+
+            <div class="center-content">
+                <span class="small-title">ДОБРО ПОЖАЛОВАТЬ В</span>
+
+                <h1><span>НИЖНИЙ</span></h1>
+
+                <div class="line"></div>
+
+                <p>ГОРОД НАД ВОЛГОЙ</p>
+            </div>
+
+        </div>
+
+        <div class="bottom-info">
+
+            <div class="year">
+                <span class="info-label">ОСНОВАН В</span>
+                <p>1221 году</p>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <span>НИЖНИЙ НОВГОРОД © 2026</span>
+    </footer>
+
+    <script src="homework.js"></script>
+
+</body>
+</html>
